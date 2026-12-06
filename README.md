@@ -33,3 +33,9 @@ Model Kerja Sama
 SaaS Berlangganan (Cloud): Langsung siap pakai tanpa perlu mengurus server dan pemeliharaan teknis.
 
 Jual Putus (Self-Hosted): Sistem dikemas dalam kontainer Docker siap pakai untuk dipasang di server atau VPS milik toko Anda sendiri, lengkap dengan pendampingan setup dari tim Mohef Tech.
+
+---
+
+## Pesan Mohef POS
+
+Tertarik memakai Mohef POS di toko Anda — lewat paket langganan maupun beli putus? Tanya paket dan jadwalkan demo lewat WhatsApp: [Hubungi Mohef Tech](https://wa.me/6282336744354).
